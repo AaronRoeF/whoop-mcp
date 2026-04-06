@@ -1,0 +1,47 @@
+{
+  "name": "@anthropic-community/whoop-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for WHOOP biometric data (recovery, sleep, strain, workouts)",
+  "main": "dist/index.js",
+  "bin": {
+    "whoop-mcp-server": "./start-mcp-server.js"
+  },
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "auth": "node auth-app.js",
+    "start-mcp": "node start-mcp-server.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "whoop",
+    "fitness",
+    "health",
+    "biometrics",
+    "sleep",
+    "recovery",
+    "hrv"
+  ],
+  "author": "AaronRoeF",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AaronRoeF/whoop-mcp-server.git"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^0.4.0",
+    "axios": "^1.6.0",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.8.0",
+    "tsx": "^4.6.0",
+    "typescript": "^5.2.0"
+  }
+}
